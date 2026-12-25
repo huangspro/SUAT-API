@@ -1,0 +1,287 @@
+
+############################################
+# Python
+############################################
+
+# Byte-compiled / optimized / DLL files
+*.txt
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+*.pyd
+*.dll
+
+# Python build / distribution
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache/
+pytestdebug.log
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+
+# Type checkers / linters
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytype/
+.ruff_cache/
+.pylint.d/
+.pyright/
+
+# Python profiling
+.prof
+.profraw
+*.lprof
+*.prof
+
+############################################
+# Virtual Environments
+############################################
+
+.env
+.env.*
+!.env.example
+!.env.sample
+venv/
+.venv/
+ENV/
+env/
+env.bak/
+venv.bak/
+
+# Conda
+.conda/
+conda-bld/
+
+# Pipenv
+Pipfile.lock
+
+# Poetry
+# Keep poetry.lock tracked for applications.
+# poetry.lock
+
+# PDM
+.pdm-python
+.pdm-build/
+
+# uv
+# Keep uv.lock tracked for applications.
+# uv.lock
+
+############################################
+# IDE: VS Code
+############################################
+
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/launch.json
+!.vscode/tasks.json
+
+# VS Code local history
+.history/
+
+############################################
+# IDE: PyCharm / IntelliJ IDEA
+############################################
+
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+############################################
+# Jupyter Notebook
+############################################
+
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+jupyter-*.json
+
+############################################
+# Documentation
+############################################
+
+docs/_build/
+site/
+_build/
+.tox/
+.readthedocs.yaml
+
+############################################
+# Build tools
+############################################
+
+target/
+pip-wheel-metadata/
+*.whl
+*.tar.gz
+
+############################################
+# OS generated files
+############################################
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd
+.VolumeIcon.icns
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.directory
+
+############################################
+# Logs and temporary files
+############################################
+
+*.log
+logs/
+log/
+tmp/
+temp/
+*.tmp
+*.temp
+*.swp
+*.swo
+*.bak
+*.orig
+*.rej
+
+############################################
+# Environment / Secrets
+############################################
+
+.env
+.env.*
+!.env.example
+!.env.sample
+secrets/
+credentials/
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+
+# Local configuration
+config.local.*
+settings.local.*
+local_settings.py
+
+############################################
+# Databases
+############################################
+
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+
+############################################
+# Data science / ML
+############################################
+
+# Model checkpoints and weights
+*.ckpt
+*.pt
+*.pth
+*.onnx
+*.h5
+*.hdf5
+*.safetensors
+
+# Serialized objects
+*.pkl
+*.pickle
+*.joblib
+
+# Large datasets (adjust to your needs)
+data/raw/
+data/processed/
+datasets/
+artifacts/
+
+# ML experiment tracking
+mlruns/
+wandb/
+.tensorboard/
+lightning_logs/
+checkpoints/
+
+############################################
+# Cloud / Deployment
+############################################
+
+.serverless/
+.aws-sam/
+.terraform/
+terraform.tfstate
+terraform.tfstate.*
+*.tfstate
+*.tfstate.*
+
+############################################
+# Other
+############################################
+
+# Editor swap files
+.*.sw?
+
+# Test artifacts
+test-results/
+playwright-report/
+blob-report/
+
+# Generated API clients
+openapi_generated/
